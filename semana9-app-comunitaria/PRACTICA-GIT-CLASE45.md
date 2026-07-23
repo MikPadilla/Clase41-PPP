@@ -14,6 +14,6 @@ Practicar ramas, stash, merge fast-forward, merge no-fast-forward y resolución 
 - No-fast-forward:
 - Conflicto:
 
-## Nota temporal
+## Mensaje de cierre
 
-Esta nota todavía no está lista para commit.
+Mensaje original de cierre de la Semana 9.
