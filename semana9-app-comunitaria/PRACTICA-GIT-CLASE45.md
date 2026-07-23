@@ -16,4 +16,4 @@ Practicar ramas, stash, merge fast-forward, merge no-fast-forward y resolución 
 
 ## Mensaje de cierre
 
-Mensaje original de cierre de la Semana 9.
+Desde tecnología, la Semana 9 demuestra que levantar, proteger, diagnosticar y documentar fortalece el proyecto.
