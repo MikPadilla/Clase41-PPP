@@ -16,4 +16,4 @@ Practicar ramas, stash, merge fast-forward, merge no-fast-forward y resolución 
 
 ## Mensaje de cierre
 
-Mensaje original de cierre de la Semana 9.
+Desde comunicaciones, la Semana 9 demuestra que documentar y verificar fortalece la confianza comunitaria.
